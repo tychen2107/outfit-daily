@@ -1,8 +1,8 @@
-衣點日常 v1.1.1
+衣點日常 v1.1.2
 ================
 部署（GitHub Pages）
 1. 建立新的 repository，例如 outfit-daily。
-2. 解壓縮本 ZIP，將 index.html、style.css、app.js、manifest.webmanifest、sw.js 及 icon-192.png、icon-512.png 一起上傳到 repository 根目錄（不要再包一層）。
+2. 解壓縮本 ZIP，將 index.html、style.css、app.js、clothes.js、clothes-worker.js、manifest.webmanifest、sw.js 及 icon-192.png、icon-512.png 一起上傳到 repository 根目錄（不要再包一層）。
 3. 在 repository 的 Pages 設定啟用從 main / (root) 部署。待 HTTPS 網址生效後，用 Android Chrome 開啟。
 4. 透過 Chrome 選單「安裝應用程式」或「加到主畫面」使用。首次連線完成快取後可離線使用。
 5. 可以在設定匯出完整 JSON 備份（含原圖、透明圖片、去背遮罩、穿搭及紀錄），並於另一裝置匯入。匯入將取代現有紀錄，請先備份。
@@ -39,3 +39,6 @@ v1.1.1 辨識相容性修正
 - 若兩個引擎都失敗，展開「辨識錯誤細節」可取得真正發生錯誤的階段及訊息。
 - 測試環境以模擬 ONNX logits 與 Transformers 輸出驗證主引擎資料流、雙引擎切換、錯誤資訊、收錄與原圖保留；未能下載真實 CDN 執行套件／權重，尚未實測真實模型。
 - 不變更資料庫名稱、備份格式或現有衣櫃。
+
+
+v1.1.2：可先框選人物再進行本機辨識，映射回完整原圖。小碎片清理、範圍／遮蔽／重疊／信心提示，AI 結果預設不勾選，使用者確認是否收錄。可在收錄前精修，擦除、保留、原圖輪廓、復原或重新框選。模型仍無法可靠分離外套與內搭，不補畫缺少的衣料或變更衣物姿勢；無法辨認可不收錄。原始照片保留，本機資料庫、原有匯出匯入不變。

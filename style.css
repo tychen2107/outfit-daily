@@ -2,3 +2,11 @@
 .outfit-import{margin:3px 0 10px;border:1px dashed #ccb9d5;background:#f1e9f2;color:#735e82}.ai-grid .details{display:grid;gap:7px}.ai-check{display:flex;align-items:center;gap:8px;margin:0;color:var(--ink);font-size:14px}.ai-check input{width:18px;height:18px;accent-color:var(--accent)}.ai-grid input:not([type=checkbox]),.ai-grid select{font-size:13px;padding:7px}.ai-grid .photo{background:#f0eae3}.ai-grid{margin-top:12px}
 
 .ai-error{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;user-select:text;color:#805d5e}.panel summary{cursor:pointer;font-size:13px;}
+
+/* 補強全身照辨識：依原始風格增加精簡狀態及手指操作。 */
+#personCropCanvas,#refineCanvas{display:block;max-width:100%;max-height:50vh;width:auto;height:auto;touch-action:none;cursor:crosshair}
+.ai-source{margin:8px 0}.ai-source img{display:block;max-width:100%;max-height:48vh;margin:8px auto 0;object-fit:contain}
+.quality-pill{display:block;border-radius:10px;background:#ebefe5;color:#52634c;padding:5px 7px;font-size:.78rem;line-height:1.4;margin:6px 0}
+.quality-pill.review{background:#f6ebd4;color:#765322}.quality-pill.bad{background:#f5dfde;color:#8e4547}
+.quality-pill.manual{background:#e0eee9;color:#39645c}.ai-warn{display:block;line-height:1.48;color:#7e6758;font-size:.76rem;overflow-wrap:anywhere;margin:5px 0}
+.ai-grid .details .block{margin-top:6px;font-size:.8rem;padding:6px;min-height:34px}.ai-check{margin:5px 0}.ai-grid .details input:not([type=checkbox]),.ai-grid .details select{width:100%;min-width:0}
